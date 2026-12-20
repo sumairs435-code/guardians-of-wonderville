@@ -1379,4 +1379,16 @@ if(profiles.length&&profiles[cur])showTitle();else{cur=0;showTitle()}
 window.__gow={RESCUE,step(n){for(let i=0;i<n;i++){if(MODE==='battle'&&G&&!G.paused)updBattle();else if(MODE==='scene'&&SC)updScene()}},get G(){return G},get MODE(){return MODE},startBattle,MISSIONS,profiles,showHub,playScene,SCENES,unlockScene,HMAP};
 }
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://dlpfrslvxbeusfommdre.supabase.co";
+const SUPABASE_KEY = "sb_publishable_Qraj43qlxiNgkopOen6YEw_R65kNuiC";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+console.log("Supabase client ready:", !!supabaseClient);
+</script>
 </body></html>
