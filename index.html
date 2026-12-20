@@ -1390,5 +1390,9 @@ const supabaseClient = window.supabase.createClient(
   SUPABASE_KEY
 );
 console.log("Supabase client ready:", !!supabaseClient);
+supabaseClient.from("game_rooms").select("id").limit(1)
+  .then(({ data, error }) => {
+    console.log("Database test:", data, error);
+  });
 </script>
 </body></html>
